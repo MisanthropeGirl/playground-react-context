@@ -14,7 +14,7 @@ function Parent({ children }: ParentProps) {
   };
 
   return (
-    <LanguageContext value={chosenLanguage}>
+    <LanguageContext.Provider value={chosenLanguage}>
       <div>
         <label htmlFor="language-picker">Pick a language</label>
         <br />
@@ -30,7 +30,7 @@ function Parent({ children }: ParentProps) {
         </select>
       </div>
       {children}
-    </LanguageContext>
+    </LanguageContext.Provider>
   );
 }
 
